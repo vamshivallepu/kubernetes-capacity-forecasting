@@ -1,0 +1,15 @@
+.env.example
+.gitignore
+README.md
+docs/metrics-and-model.md
+forecasting/forecast_capacity.py
+forecasting/prometheus_client.py
+forecasting/scenario_model.py
+grafana/capacity-dashboard.json
+k8s/kind-cluster.yaml
+k8s/load-generator.yaml
+k8s/namespace.yaml
+k8s/sample-services.yaml
+monitoring/values.yaml
+reporting/weekly-capacity-report-template.md
+requirements.txt
